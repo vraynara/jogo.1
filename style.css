@@ -1,0 +1,100 @@
+body {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+#game-container {
+    text-align: center;
+    width: 800px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    background: #2d2d2d;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+header {
+    grid-column: 1 / span 2;
+    border-bottom: 2px solid #444;
+    padding-bottom: 15px;
+}
+
+.stats p {
+    font-size: 1.2rem;
+    display: inline-block;
+    margin: 0 15px;
+    color: #ffd700;
+}
+
+/* Botão de Clique Principal */
+#click-btn {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 8px solid #ffd700;
+    background: #e6c200;
+    color: #1a1a1a;
+    font-weight: bold;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: transform 0.1s, background 0.3s;
+    margin-top: 40px;
+}
+
+#click-btn:active {
+    transform: scale(0.95);
+}
+
+#click-btn:hover {
+    background: #fff000;
+}
+
+/* Painel de Upgrades */
+#upgrade-panel {
+    background: #383838;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.upgrade-item {
+    margin-bottom: 20px;
+    padding: 10px;
+    border-bottom: 1px solid #555;
+}
+
+.upgrade-item button {
+    width: 100%;
+    padding: 8px;
+    cursor: pointer;
+    background: #4caf50;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.upgrade-item button:disabled {
+    background: #666;
+    cursor: not-allowed;
+}
+
+#reset-btn {
+    margin-top: 20px;
+    background: #f44336;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.8rem;
+}
