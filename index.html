@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Moeda Clicker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="game-container">
+        <header>
+            <h1>Moeda Clicker</h1>
+            <div class="stats">
+                <p>Moedas: <span id="coin-count">0</span></p>
+                <p>Por Clique: <span id="cpc-count">1</span></p>
+                <p>Por Segundo: <span id="cps-count">0</span></p>
+            </div>
+        </header>
+
+        <main>
+            <button id="click-btn">Clique para ganhar moedas</button>
+        </main>
+
+        <aside id="upgrade-panel">
+            <h2>Melhorias</h2>
+            
+            <div class="upgrade-item">
+                <button id="buy-clicker">Melhorar Clique (+1/clique)</button>
+                <p>Custo: <span id="cost-clicker">10</span></p>
+            </div>
+
+            <div class="upgrade-item">
+                <button id="buy-auto1">Ajudante (+1/seg)</button>
+                <p>Custo: <span id="cost-auto1">50</span></p>
+            </div>
+
+            <div class="upgrade-item">
+                <button id="buy-auto5">Mineradora (+5/seg)</button>
+                <p>Custo: <span id="cost-auto5">150</span></p>
+            </div>
+
+            <button id="reset-btn">Resetar Jogo</button>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
